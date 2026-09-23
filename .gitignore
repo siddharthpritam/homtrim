@@ -1,0 +1,25 @@
+# build products
+ht_trim
+build/
+*.o
+*.out
+
+# generated outputs
+results/*
+*_outputs/
+*_work/
+logs/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS/editor noise
+.DS_Store
+._*
+.vscode/
+.idea/
+
+!results/.gitkeep

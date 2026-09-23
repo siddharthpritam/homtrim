@@ -1,0 +1,10 @@
+experiment,family,n,target_degree,block_size,p,pipeline,cases,ok_cases,ph_ok_cases,trim_ok_cases,mean_m,mean_avg_degree,mean_removed_pct,mean_extra_removed_pct_vs_dom,mean_trim_seconds,mean_ph_seconds,mean_total_seconds,mean_raw_ph_seconds,mean_speedup_vs_raw_total,mean_incremental_speedup_hom_vs_dom,ph_timeouts,trim_timeouts,ph_match_raw_all
+C_scaling_p_degree,block_clique,600,0,12,1,dom_trim,1,1,0,1,3300.0,11.0,10.454545,,0.018546,,,,,,0,0,True
+C_scaling_p_degree,block_clique,600,0,12,1,hom_trim,1,1,0,1,3300.0,11.0,49.848485,39.39394,0.026359,,,,,,0,0,True
+C_scaling_p_degree,block_clique,600,0,12,1,raw_ripser,1,1,0,0,3300.0,11.0,0.0,,0.0,,,,,,0,0,True
+C_scaling_p_degree,block_clique,600,0,12,2,dom_trim,1,1,0,1,3300.0,11.0,10.454545,,0.022062,,,,,,0,0,True
+C_scaling_p_degree,block_clique,600,0,12,2,hom_trim,1,1,0,1,3300.0,11.0,43.545455,33.09091,0.037796,,,,,,0,0,True
+C_scaling_p_degree,block_clique,600,0,12,2,raw_ripser,1,1,0,0,3300.0,11.0,0.0,,0.0,,,,,,0,0,True
+C_scaling_p_degree,block_clique,600,0,12,3,dom_trim,1,1,0,1,3300.0,11.0,10.454545,,0.020026,,,,,,0,0,True
+C_scaling_p_degree,block_clique,600,0,12,3,hom_trim,1,1,0,1,3300.0,11.0,42.363636,31.909091,0.044585,,,,,,0,0,True
+C_scaling_p_degree,block_clique,600,0,12,3,raw_ripser,1,1,0,0,3300.0,11.0,0.0,,0.0,,,,,,0,0,True

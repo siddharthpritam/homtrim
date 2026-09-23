@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite both the software and the paper."
+title: "HomTrim: certified homological trimming of filtered flag complexes"
+abstract: >-
+  Implementation of a quantitative homological certificate for removing
+  vertices and edges from a filtered simplicial complex before computing
+  persistent homology, with exact and approximate guarantees.
+type: software
+authors:
+  - family-names: Pritam
+    given-names: Siddharth
+    affiliation: Chennai Mathematical Institute
+    email: spritam@cmi.ac.in
+    # orcid: "https://orcid.org/0000-0000-0000-0000"
+repository-code: "https://github.com/siddharthpritam/homtrim"
+license: MIT
+version: 0.1.0
+date-released: 2026-09-23
+keywords:
+  - persistent homology
+  - topological data analysis
+  - computational topology
+  - flag complexes
+  - preprocessing
+preferred-citation:
+  type: article
+  title: "Homological Trimming and Regularity of Filtrations via Local Obstruction Modules"
+  authors:
+    - family-names: Pritam
+      given-names: Siddharth
+  year: 2026
+  journal: "arXiv preprint"
+  # url: "https://arxiv.org/abs/XXXX.XXXXX"

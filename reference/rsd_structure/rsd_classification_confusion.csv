@@ -1,0 +1,4 @@
+true,clique_rich,cycle_rich,sparse_random
+clique_rich,20,0,0
+cycle_rich,0,20,0
+sparse_random,0,0,20

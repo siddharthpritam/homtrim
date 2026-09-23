@@ -1,0 +1,4 @@
+family,edges_mean,edges_std,regular_frac_mean,regular_frac_std,median_margin_mean,median_margin_std,q90_margin_mean,q90_margin_std,finite_R_frac_mean,finite_R_frac_std,right_H1_frac_mean,right_H1_frac_std,inf_R_frac_mean,inf_R_frac_std
+clique_rich,388.9,6.1035,0.5318,0.0234,0.1484,0.0252,0.4735,0.0519,0.2491,0.0368,0.0734,0.0206,0.7509,0.0368
+cycle_rich,280.8,4.4556,0.1443,0.0147,0.1184,0.0215,0.2244,0.0107,0.6439,0.0391,0.2922,0.0238,0.3561,0.0391
+sparse_random,448.95,17.7896,0.2055,0.0205,0.1481,0.0216,0.4536,0.0509,0.3677,0.0477,0.0,0.0,0.6323,0.0477

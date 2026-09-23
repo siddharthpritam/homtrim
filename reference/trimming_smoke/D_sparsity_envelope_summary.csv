@@ -1,0 +1,13 @@
+experiment,family,n,target_degree,block_size,p,pipeline,cases,ok_cases,ph_ok_cases,trim_ok_cases,mean_m,mean_avg_degree,mean_removed_pct,mean_extra_removed_pct_vs_dom,mean_trim_seconds,mean_ph_seconds,mean_total_seconds,mean_raw_ph_seconds,mean_speedup_vs_raw_total,mean_incremental_speedup_hom_vs_dom,ph_timeouts,trim_timeouts,ph_match_raw_all
+D_sparsity_envelope,geom_knn2,600,8,0,2,dom_trim,1,1,0,1,2782.0,9.273333,58.087707,,0.01245,,,,,,0,0,True
+D_sparsity_envelope,geom_knn2,600,8,0,2,hom_trim,1,1,0,1,2782.0,9.273333,60.424155,2.336448,0.014881,,,,,,0,0,True
+D_sparsity_envelope,geom_knn2,600,8,0,2,raw_ripser,1,1,0,0,2782.0,9.273333,0.0,,0.0,,,,,,0,0,True
+D_sparsity_envelope,geom_knn2,600,16,0,2,dom_trim,1,1,0,1,5402.0,18.006667,69.029989,,0.021233,,,,,,0,0,True
+D_sparsity_envelope,geom_knn2,600,16,0,2,hom_trim,1,1,0,1,5402.0,18.006667,71.38097,2.350981,0.02499,,,,,,0,0,True
+D_sparsity_envelope,geom_knn2,600,16,0,2,raw_ripser,1,1,0,0,5402.0,18.006667,0.0,,0.0,,,,,,0,0,True
+D_sparsity_envelope,sparse_matrix,600,8,0,2,dom_trim,1,1,0,1,2400.0,8.0,28.583333,,0.016149,,,,,,0,0,True
+D_sparsity_envelope,sparse_matrix,600,8,0,2,hom_trim,1,1,0,1,2400.0,8.0,36.0,7.416667,0.016423,,,,,,0,0,True
+D_sparsity_envelope,sparse_matrix,600,8,0,2,raw_ripser,1,1,0,0,2400.0,8.0,0.0,,0.0,,,,,,0,0,True
+D_sparsity_envelope,sparse_matrix,600,16,0,2,dom_trim,1,1,0,1,4800.0,16.0,18.145833,,0.022897,,,,,,0,0,True
+D_sparsity_envelope,sparse_matrix,600,16,0,2,hom_trim,1,1,0,1,4800.0,16.0,27.8125,9.666667,0.038155,,,,,,0,0,True
+D_sparsity_envelope,sparse_matrix,600,16,0,2,raw_ripser,1,1,0,0,4800.0,16.0,0.0,,0.0,,,,,,0,0,True

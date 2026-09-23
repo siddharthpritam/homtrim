@@ -1,0 +1,27 @@
+{
+  "profile": "smoke",
+  "seeds": [
+    1,
+    2,
+    3
+  ],
+  "skip_ph": true,
+  "ph_timeout": 3600.0,
+  "trim_timeout": 120.0,
+  "count_simplices": "auto",
+  "num_cases": 23,
+  "pipelines": [
+    "raw_ripser",
+    "dom_trim",
+    "hom_trim"
+  ],
+  "notation": "p denotes maximum homological degree.",
+  "csv_files": [
+    "A_value_add_large_sparse_raw.csv",
+    "B_scaling_n_points_raw.csv",
+    "C_scaling_p_degree_raw.csv",
+    "D_sparsity_envelope_raw.csv",
+    "E_high_p_sparse_success_raw.csv"
+  ],
+  "created_at_unix": 1783621611.9333963
+}

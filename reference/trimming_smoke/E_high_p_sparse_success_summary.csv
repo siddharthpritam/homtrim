@@ -1,0 +1,7 @@
+experiment,family,n,target_degree,block_size,p,pipeline,cases,ok_cases,ph_ok_cases,trim_ok_cases,mean_m,mean_avg_degree,mean_removed_pct,mean_extra_removed_pct_vs_dom,mean_trim_seconds,mean_ph_seconds,mean_total_seconds,mean_raw_ph_seconds,mean_speedup_vs_raw_total,mean_incremental_speedup_hom_vs_dom,ph_timeouts,trim_timeouts,ph_match_raw_all
+E_high_p_sparse_success,block_clique,1000,0,12,2,dom_trim,1,1,0,1,5484.0,10.968,10.412108,,0.025514,,,,,,0,0,True
+E_high_p_sparse_success,block_clique,1000,0,12,2,hom_trim,1,1,0,1,5484.0,10.968,43.745441,33.333333,0.048413,,,,,,0,0,True
+E_high_p_sparse_success,block_clique,1000,0,12,2,raw_ripser,1,1,0,0,5484.0,10.968,0.0,,0.0,,,,,,0,0,True
+E_high_p_sparse_success,block_clique,1000,0,12,3,dom_trim,1,1,0,1,5484.0,10.968,10.412108,,0.027171,,,,,,0,0,True
+E_high_p_sparse_success,block_clique,1000,0,12,3,hom_trim,1,1,0,1,5484.0,10.968,42.870168,32.45806,0.075079,,,,,,0,0,True
+E_high_p_sparse_success,block_clique,1000,0,12,3,raw_ripser,1,1,0,0,5484.0,10.968,0.0,,0.0,,,,,,0,0,True

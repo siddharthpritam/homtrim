@@ -1,0 +1,7 @@
+feature_set,features,accuracy,correct,total
+all_five,regular_frac;median_margin;finite_R_frac;right_H1_frac;inf_R_frac,1.0,60,60
+regular_plus_right_H1,regular_frac;right_H1_frac,1.0,60,60
+finite_R_plus_right_H1,finite_R_frac;right_H1_frac,0.9833333333333333,59,60
+regular_only,regular_frac,0.9666666666666667,58,60
+right_H1_only,right_H1_frac,0.9833333333333333,59,60
+median_margin_only,median_margin,0.36666666666666664,22,60
